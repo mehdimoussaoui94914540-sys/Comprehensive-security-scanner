@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Advanced Neural Heuristic Scanner",
+  "description": "A comprehensive security scanning application designed to detect both legacy and modern threats using deep heuristic analysis.",
+  "requestFramePermissions": []
+}
